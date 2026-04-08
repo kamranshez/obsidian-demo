@@ -4,81 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "2de57054f0a2d4e9",
+        "id": "caccfb1cccdefe6a",
         "type": "tabs",
         "children": [
           {
-            "id": "757857ecb6f8e741",
+            "id": "71ce1e6d26bdf15d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "My Test Notes.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "My Test Notes"
-            }
-          },
-          {
-            "id": "c2f035fd4869dd13",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3-resources/AgenticAI/Harness Claude Intelligence.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Harness Claude Intelligence"
-            }
-          },
-          {
-            "id": "2b259c0336698a2b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-projects/Holidays 2024/Planning holidays.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Planning holidays"
-            }
-          },
-          {
-            "id": "51992531498f57dd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-projects/Holidays 2024/Norway plan.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Norway plan"
-            }
-          },
-          {
-            "id": "b1722b619932d89b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-projects/Holidays 2024/Swedan Plan.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Swedan Plan"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -151,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1-projects/Holidays 2024/Swedan Plan.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Swedan Plan"
+              "title": "Backlinks"
             }
           },
           {
@@ -170,12 +108,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1-projects/Holidays 2024/Swedan Plan.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Swedan Plan"
+              "title": "Outgoing links"
             }
           },
           {
@@ -213,13 +150,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-projects/Holidays 2024/Swedan Plan.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Swedan Plan"
+              "title": "Outline"
             }
           }
         ],
@@ -238,12 +174,15 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b1722b619932d89b",
+  "active": "71ce1e6d26bdf15d",
   "lastOpenFiles": [
     "1-projects/Holidays 2024/Norway plan.md",
+    "0-inbox/git test.md",
+    "1-projects/Holidays 2024/Swedan Plan.md",
     "3-resources/AgenticAI/Harness Claude Intelligence.md",
     "0-inbox/Idea about holiday.md",
     "0-inbox/Test Inbox notes.md",
@@ -253,7 +192,6 @@
     "3-resources/AgenticAI",
     "Untitled",
     "1-projects/Holidays 2024/Nomadic.md",
-    "1-projects/Holidays 2024/Swedan Plan.md",
     "1-projects/Holidays 2024/Planning holidays.md",
     "1-projects/Holidays 2024/Holidays planning 2024",
     "1-projects/Holidays 2024",
